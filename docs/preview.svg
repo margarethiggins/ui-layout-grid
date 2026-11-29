@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <style>
+      .f-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="8" fill="#0f0b0e" stroke="#352733" stroke-width="1.5"/>
+
+  <!-- Top AI Workbench Header -->
+  <rect x="16" y="14" width="928" height="36" rx="4" fill="#181217" stroke="#352733"/>
+  <text x="32" y="37" fill="#fce7f3" font-size="13.5" font-weight="700" class="f-sans">Davinci Resolve Studio 19 X64 — Local Inference &amp; Node Graph Workbench (v2.3.6)</text>
+  <text x="928" y="37" fill="#8b5cf6" font-size="11" text-anchor="end" class="f-mono">CUDA 12.6 · VRAM: 12.7/16.0 GB · 50.1 tok/s</text>
+
+  <!-- Node Graph Canvas -->
+  <rect x="16" y="60" width="604" height="464" rx="5" fill="#0f0b0e" stroke="#352733"/>
+  <!-- Connecting Bezier Wires -->
+  <path d="M 224 168 C 268 168, 268 232, 312 232" stroke="#ec4899" stroke-width="2.5" fill="none"/>
+  <path d="M 224 338 C 268 338, 268 262, 312 262" stroke="#8b5cf6" stroke-width="2.5" fill="none"/>
+  <path d="M 484 248 C 512 248, 512 248, 536 248" stroke="#f59e0b" stroke-width="2.5" fill="none"/>
+
+  <!-- Node 1: Checkpoint / Runtime Loader -->
+  <rect x="36" y="106" width="188" height="128" rx="5" fill="#181217" stroke="#ec4899" stroke-width="1.5"/>
+  <rect x="36" y="106" width="188" height="24" rx="5" fill="#211920"/>
+  <text x="48" y="122" fill="#fce7f3" font-size="11" font-weight="600" class="f-sans">Runtime Engine Loader</text>
+  <text x="48" y="148" fill="#9ca3af" font-size="10" class="f-mono">Precision: FP8 / Safetensors</text>
+  <text x="48" y="168" fill="#9ca3af" font-size="10" class="f-mono">Backend: Windows 10/11 (x64) </text>
+  <text x="48" y="188" fill="#8b5cf6" font-size="10" class="f-mono">FlashAttention-2: Enabled</text>
+  <circle cx="224" cy="168" r="5" fill="#ec4899"/>
+
+  <!-- Node 2: Context / LoRA Conditioner -->
+  <rect x="36" y="274" width="188" height="128" rx="5" fill="#181217" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="36" y="274" width="188" height="24" rx="5" fill="#211920"/>
+  <text x="48" y="290" fill="#fce7f3" font-size="11" font-weight="600" class="f-sans">Context &amp; Tensor Pipeline</text>
+  <text x="48" y="316" fill="#9ca3af" font-size="10" class="f-mono">Batch Size: 4 (Dynamic)</text>
+  <text x="48" y="336" fill="#9ca3af" font-size="10" class="f-mono">KV Cache: 32,768 Tokens</text>
+  <text x="48" y="356" fill="#8b5cf6" font-size="10" class="f-mono">Zero-Telemetry Mode: ON</text>
+  <circle cx="224" cy="338" r="5" fill="#8b5cf6"/>
+
+  <!-- Node 3: Primary Sampler / Execution Graph -->
+  <rect x="312" y="164" width="172" height="172" rx="5" fill="#181217" stroke="#352733" stroke-width="1.5"/>
+  <rect x="312" y="164" width="172" height="24" rx="5" fill="#ec4899"/>
+  <text x="324" y="180" fill="#ffffff" font-size="11" font-weight="600" class="f-sans">Execution Scheduler</text>
+  <circle cx="312" cy="232" r="5" fill="#ec4899"/>
+  <circle cx="312" cy="262" r="5" fill="#8b5cf6"/>
+  <text x="324" y="212" fill="#fce7f3" font-size="10.5" class="f-mono">Steps / Passes: 28</text>
+  <text x="324" y="232" fill="#fce7f3" font-size="10.5" class="f-mono">CFG / Temp: 0.70</text>
+  <text x="324" y="252" fill="#fce7f3" font-size="10.5" class="f-mono">Seed: 58376448</text>
+  <text x="324" y="272" fill="#8b5cf6" font-size="10.5" class="f-mono">Throughput: 50.1/s</text>
+  <circle cx="484" cy="248" r="5" fill="#f59e0b"/>
+
+  <!-- Bottom Telemetry Bar inside Canvas -->
+  <rect x="36" y="438" width="564" height="68" rx="4" fill="#181217" stroke="#352733"/>
+  <text x="50" y="460" fill="#fce7f3" font-size="11" class="f-mono">Process: DavinciResolve19X64-Studio.exe (v2.3.6 · Build c41f640c)</text>
+  <text x="50" y="480" fill="#9ca3af" font-size="10.5" class="f-mono">VRAM Allocation Pool: [||||||||||||||||||||......] 12.7 GB / 16.0 GB (Dedicated)</text>
+
+  <!-- Right Inspector Column -->
+  <rect x="628" y="60" width="316" height="464" rx="5" fill="#181217" stroke="#352733"/>
+  <text x="642" y="92" fill="#fce7f3" font-size="12.5" font-weight="600" class="f-sans">Active Pipeline Capabilities</text>
+  
+    <rect x="638" y="118" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="138" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">FP8 / INT4 Quantized Tensor Inferenc</text>
+    <text x="652" y="155" fill="#8b5cf6" font-size="10" class="f-mono">Node #1 · FP8/CUDA Kernel Ready</text>
+    <rect x="638" y="174" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="194" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">Automated Node Graph &amp; Context Cachi</text>
+    <text x="652" y="211" fill="#8b5cf6" font-size="10" class="f-mono">Node #2 · FP8/CUDA Kernel Ready</text>
+    <rect x="638" y="230" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="250" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">CUDA 12.6 / DirectML Memory Pool Opt</text>
+    <text x="652" y="267" fill="#8b5cf6" font-size="10" class="f-mono">Node #3 · FP8/CUDA Kernel Ready</text>
+    <rect x="638" y="286" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="306" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">Local API Endpoint &amp; Streaming Worke</text>
+    <text x="652" y="323" fill="#8b5cf6" font-size="10" class="f-mono">Node #4 · FP8/CUDA Kernel Ready</text>
+    <rect x="638" y="342" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="362" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">Batch Prompt Queue &amp; Checkpoint Merg</text>
+    <text x="652" y="379" fill="#8b5cf6" font-size="10" class="f-mono">Node #5 · FP8/CUDA Kernel Ready</text>
+    <rect x="638" y="398" width="292" height="48" rx="4" fill="#211920" stroke="#352733"/>
+    <text x="652" y="418" fill="#fce7f3" font-size="11.5" font-weight="600" class="f-sans">Zero-Telemetry Offline Workspace Pro</text>
+    <text x="652" y="435" fill="#8b5cf6" font-size="10" class="f-mono">Node #6 · FP8/CUDA Kernel Ready</text>
+
+</svg>
